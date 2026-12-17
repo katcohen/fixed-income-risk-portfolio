@@ -4,7 +4,26 @@ A collection of projects demonstrating knowledge and skills in fixed income, cre
 
 
 ---
+## Featured Investment Research
 
+### U.S. High-Yield Credit Market Review | Q3 2026
+
+An independent quarterly assessment of the U.S. high-yield
+corporate bond market, examining macroeconomic developments,
+credit fundamentals, and fixed-income performance drivers.
+
+**Research Highlights**
+
+- Treasury yield movements and monetary policy developments
+- Credit spread dynamics and relative valuations
+- Performance across credit quality tiers
+- Interest rate and credit spread attribution
+- Default trends and refinancing risk
+- Forward-looking credit market considerations
+
+**Benchmark:** ICE BofA US High Yield Index
+
+[View Research Report (PDF)](docs/memo_templates/US_High_Yield_Credit_Review_Q3_2026.pdf)
 ## 🚀 Projects
 
 ### 1. Factor Model & Risk Attribution (IG Credit) 
